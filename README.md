@@ -55,8 +55,8 @@ I'm building in public. Every project here is a step toward that goal.
 | [MyPortfolio](https://github.com/bkdandzo/MyPortfolio) | Personal developer portfolio — [live on Vercel](https://my-portfolio-bkdandzo17.vercel.app) | HTML, CSS |
 | [DentaCare](https://github.com/bkdandzo/React/tree/React-JS-Week-4-Class-Exercise/DentaCare) | Clone of a dental clinic site, rebuilt from HTML into 10 React components | React, Tailwind, Vite |
 | [Coza-Store](https://github.com/bkdandzo/Coza-Store) | Clone of Colorlib's Coza Store homepage, with a responsive product grid | HTML, Tailwind |
-| [HorizonsOffices](https://github.com/bkdandzo/HorizonsOffices) | Office space landing page | HTML, Tailwind |
-| [LawWebsite-TailWindW4](https://github.com/bkdandzo/LawWebsite-TailWindW4) | Professional law firm website built with Tailwind CSS | HTML, Tailwind |
+| [HorizonsOffices](https://github.com/bkdandzo/HorizonsOffices) | Clone of the Horizons Offices website, built while learning | HTML, Tailwind |
+| [LawWebsite-TailWindW4](https://github.com/bkdandzo/LawWebsite-TailWindW4) | Clone of a law firm website with a video background, built while learning | HTML, Tailwind |
  
 > 🚧 **More projects actively being built** as I progress through CodeTrain Africa's Software Engineering curriculum.
 
