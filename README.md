@@ -52,6 +52,7 @@ I'm building in public. Every project here is a step toward that goal.
 | Project | Description | Tech |
 |---|---|---|
 | [JS AI Tutor](https://github.com/bkdandzo/JS-CodingTutor) | Full-stack AI tutoring app with RAG knowledge base and streaming chat interface | Python, FastAPI, RAG, OpenRouter API |
+| [Bookkeeping Agent](https://github.com/bkdandzo/AI-Agent-Course) | Bookkeeping assistant for an AI agent, with the accounting checks done in code — built in CodeTrain's AI Acceleration Program | TypeScript, Node.js, Express |
 | [ePortfolio](https://github.com/bkdandzo/ePortfolio) | Current developer portfolio — [live on Vercel](https://e-portfolio-ten-ashen.vercel.app) | HTML, CSS |
 | [MyPortfolio](https://github.com/bkdandzo/MyPortfolio) | My first portfolio, kept to show my progress — [live on Vercel](https://my-portfolio-bkdandzo17.vercel.app) | HTML, CSS |
 | [DentaCare](https://github.com/bkdandzo/React/tree/React-JS-Week-4-Class-Exercise/DentaCare) | Clone of a dental clinic site, rebuilt from HTML into 10 React components | React, Tailwind, Vite |
