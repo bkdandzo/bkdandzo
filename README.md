@@ -1,4 +1,5 @@
 <div align="center">
+
 # Hi there, I'm Bless Kojo Dandzo 👋🏾
  
 ### Aspiring Cybersecurity Analyst · Full-Stack Developer in Training · Ghana 🇬🇭
@@ -20,7 +21,7 @@ Since then I've been building relentlessly:
 - 🔐 **Cisco Introduction to Cybersecurity** — certified by Cisco Networking Academy
 - 🌐 **IBM Web Development Fundamentals** — certified by IBM SkillsBuild
 - 💻 Currently completing a **Software Engineering bootcamp at CodeTrain Africa** (graduating April 2027)
-- 🎯 Preparing for a **Master's in Cybersecurity** at an international university
+
 I'm building in public. Every project here is a step toward that goal.
 
  
@@ -51,10 +52,10 @@ I'm building in public. Every project here is a step toward that goal.
 | Project | Description | Tech |
 |---|---|---|
 | [JS AI Tutor](https://github.com/bkdandzo/JS-CodingTutor) | Full-stack AI tutoring app with RAG knowledge base and streaming chat interface | Python, FastAPI, RAG, OpenRouter API |
-| [MyPortfolio](https://github.com/bkdandzo/MyPortfolio) | Personal developer portfolio — live on Vercel | HTML, CSS, JS |
-| [DentaCare](https://github.com/bkdandzo/DentaCare) | Multi-section dental clinic site built as a componentised React app | React, Tailwind, Vite |
-| [Coza-Store](https://github.com/bkdandzo/Coza-Store) | Responsive e-commerce storefront with sticky nav and cart UI | HTML, Tailwind, JS |
-| [HorizonsOffices](https://github.com/bkdandzo/HorizonsOffices) | Office space landing page, fully responsive across breakpoints | HTML, Tailwind, JS |
+| [MyPortfolio](https://github.com/bkdandzo/MyPortfolio) | Personal developer portfolio — [live on Vercel](https://my-portfolio-bkdandzo17.vercel.app) | HTML, CSS |
+| [DentaCare](https://github.com/bkdandzo/React/tree/React-JS-Week-4-Class-Exercise/DentaCare) | Clone of a multi-section dental clinic site, built with reusable React components | React, Tailwind, Vite |
+| [Coza-Store](https://github.com/bkdandzo/Coza-Store) | Responsive e-commerce storefront page | HTML, Tailwind |
+| [HorizonsOffices](https://github.com/bkdandzo/HorizonsOffices) | Office space landing page | HTML, Tailwind |
 | [LawWebsite-TailWindW4](https://github.com/bkdandzo/LawWebsite-TailWindW4) | Professional law firm website built with Tailwind CSS | HTML, Tailwind |
  
 > 🚧 **More projects actively being built** as I progress through CodeTrain Africa's Software Engineering curriculum.
@@ -74,7 +75,6 @@ I'm building in public. Every project here is a step toward that goal.
 ## 📚 Currently Learning
  
 ```text
-🔐  CompTIA Security+          ████░░░░░░░░   Studying
 ⚛️   React & JavaScript (ES6+) ███████░░░░░   In progress via CodeTrain
 ☁️   AWS Cloud Security        █████░░░░░░░   Building on re/Start foundation
 🐧  Linux & Networking         ████░░░░░░░░   Deepening via TryHackMe
@@ -85,15 +85,15 @@ I'm building in public. Every project here is a step toward that goal.
 ## 🎯 What I'm Working Toward
  
 - 🏗️ **Right now** — Completing CodeTrain Africa Software Engineering bootcamp (April 2027)
-- 📜 **Mid-2026** — Sitting CompTIA Security+ exam
-- 🌍 **Late 2026** — Applying for MSc Cybersecurity programs in Canada, Germany & the Netherlands
+- 🔐 **Next** — Building practical cybersecurity experience through labs and projects, then CompTIA Security+
 - 💼 **Open to** — Remote junior developer roles, cybersecurity internships, collaborative projects
 ---
  
 ## 📊 GitHub Stats
  
 <div align="center">
-[Bless's GitHub Stats](https://github-readme-stats.vercel.app/api?username=bkdandzo&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
+
+![Bless's GitHub Stats](https://github-readme-stats.vercel.app/api?username=bkdandzo&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
  
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bkdandzo&layout=compact&theme=github_dark&hide_border=true)
  
@@ -104,14 +104,16 @@ I'm building in public. Every project here is a step toward that goal.
 I'm open to conversations about:
 - 🔐 Cybersecurity — tools, learning paths, CTF challenges
 - 💻 Web development — projects, collaboration, feedback on my work
-- 🎓 Grad school in tech — especially Canada, Germany, Netherlands
 - 🌍 Remote opportunities — junior developer or security analyst roles
-**Reach me at:** blesskojodandzo@gmail.com
-**LinkedIn:** [bless-kojo-dandzo](https://www.linkedin.com/in/bless-kojo-dandzo-3a5062172/)
+
+**Reach me at:**
+- 📧 blesskojodandzo@gmail.com
+- 💼 LinkedIn — [bless-kojo-dandzo](https://www.linkedin.com/in/bless-kojo-dandzo-3a5062172/)
 - 🔐 TryHackMe — [blesskojodandzo17](https://tryhackme.com/p/blesskojodandzo17)
 ---
  
 <div align="center">
+
 *"The discipline you build in the dark is what shows up when the lights come on."*
  
 ![Profile Views](https://komarev.com/ghpvc/?username=bkdandzo&color=0077B5&style=flat)
