@@ -54,7 +54,7 @@ I'm building in public. Every project here is a step toward that goal.
 | [JS AI Tutor](https://github.com/bkdandzo/JS-CodingTutor) | Full-stack AI tutoring app with RAG knowledge base and streaming chat interface | Python, FastAPI, RAG, OpenRouter API |
 | [MyPortfolio](https://github.com/bkdandzo/MyPortfolio) | Personal developer portfolio — [live on Vercel](https://my-portfolio-bkdandzo17.vercel.app) | HTML, CSS |
 | [DentaCare](https://github.com/bkdandzo/React/tree/React-JS-Week-4-Class-Exercise/DentaCare) | Clone of a dental clinic site, rebuilt from HTML into 10 React components | React, Tailwind, Vite |
-| [Coza-Store](https://github.com/bkdandzo/Coza-Store) | Responsive e-commerce storefront page | HTML, Tailwind |
+| [Coza-Store](https://github.com/bkdandzo/Coza-Store) | Clone of Colorlib's Coza Store homepage, with a responsive product grid | HTML, Tailwind |
 | [HorizonsOffices](https://github.com/bkdandzo/HorizonsOffices) | Office space landing page | HTML, Tailwind |
 | [LawWebsite-TailWindW4](https://github.com/bkdandzo/LawWebsite-TailWindW4) | Professional law firm website built with Tailwind CSS | HTML, Tailwind |
  
